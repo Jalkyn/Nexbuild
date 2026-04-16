@@ -3,8 +3,6 @@
 import {motion} from 'framer-motion';
 import {useTranslations} from 'next-intl';
 
-const icons = ['⚡', '🔬', '🌐'];
-
 export function About() {
   const t = useTranslations('about');
 
