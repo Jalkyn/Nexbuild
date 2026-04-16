@@ -1,0 +1,94 @@
+{
+  "nav": {
+    "services": "Services",
+    "projects": "Projets",
+    "team": "Équipe",
+    "contact": "Contact",
+    "cta": "Nous contacter"
+  },
+  "hero": {
+    "label": "Ben Guerir, Maroc · Fondé en 2025",
+    "headline1": "Construisez la Prochaine.",
+    "headline2": "Avec l'IA, la Robotique & le Web.",
+    "body": "Nous sommes une équipe de 4 ingénieurs spécialisés en IA, Machine Learning, Robotique et Développement Full-Stack. Nous transformons des idées complexes en solutions concrètes et innovantes.",
+    "cta_primary": "Voir nos projets",
+    "cta_secondary": "Nous contacter",
+    "stats": {
+      "projects": "Projets",
+      "awards": "Prix",
+      "clients": "Clients",
+      "technologies": "Technologies"
+    }
+  },
+  "about": {
+    "label": "QUI SOMMES-NOUS",
+    "title": "L'ingénierie à l'intersection de l'IA, de la Robotique et du Web.",
+    "body1": "Nexbuild est un collectif d'ingénieurs passionnés qui travaillent à l'intersection de l'intelligence artificielle, de la robotique et des technologies web.",
+    "body2": "Nous livrons des solutions de qualité production pour des startups, des groupes industriels et des institutions de recherche — des systèmes de vision par ordinateur aux plateformes full-stack et aux robots autonomes. Chaque projet est abordé avec rigueur d'ingénierie et un focus sur l'impact réel.",
+    "card1_title": "Qualité production",
+    "card1_body": "Chaque solution est construite pour être déployée, pas juste démontrée.",
+    "card2_title": "Ancré dans la recherche",
+    "card2_body": "Nous combinons la rigueur académique avec l'ingénierie du monde réel.",
+    "card3_title": "Multilingue",
+    "card3_body": "Nous développons en français, anglais et arabe avec support RTL complet."
+  },
+  "services": {
+    "label": "CE QUE NOUS FAISONS",
+    "title": "Nos services",
+    "ai_title": "IA & Machine Learning",
+    "ai_desc": "Grands modèles de langage, architectures RAG, Vision par ordinateur, NLP, pipelines IA agentiques, automatisation n8n, MLOps, fine-tuning de modèles, analyse de sentiment, détection d'objets.",
+    "robotics_title": "Robotique & Systèmes embarqués",
+    "robotics_desc": "ROS, Arduino, ESP32, FreeRTOS, cinématique inverse, programmation de démarche, CAO SolidWorks, commande PID, navigation autonome, fusion de capteurs.",
+    "web_title": "Développement Web & Mobile",
+    "web_desc": "React, Next.js, TypeScript, FastAPI, Flask, Node.js, Expo / React Native, plateformes full-stack, APIs REST, applications web bilingues avec support RTL.",
+    "data_title": "Data Science & Analytique",
+    "data_desc": "Modélisation prédictive, tableaux de bord (Power BI, Plotly, Dash), détection d'anomalies, MLflow, FAISS, Qdrant, analyse statistique, pipelines de données."
+  },
+  "projects": {
+    "label": "CE QUE NOUS AVONS CONSTRUIT",
+    "title": "Nos projets",
+    "filter_all": "Tous",
+    "filter_ai": "IA / ML",
+    "filter_robotics": "Robotique",
+    "filter_web": "Web",
+    "filter_data": "Data",
+    "github_button": "Voir sur GitHub",
+    "huggingface_button": "Voir sur HuggingFace"
+  },
+  "team": {
+    "label": "NOTRE ÉQUIPE",
+    "title": "Les personnes derrière Nexbuild",
+    "photo_placeholder": "[PHOTO : {name}]"
+  },
+  "clients": {
+    "label": "ILS NOUS FONT CONFIANCE",
+    "title": "Nos clients & partenaires"
+  },
+  "awards": {
+    "label": "RECONNAISSANCE",
+    "title": "Prix & distinctions"
+  },
+  "contact": {
+    "title": "Construisons ensemble.",
+    "body": "Vous avez un projet en tête ? Nous serions ravis d'en discuter.",
+    "button": "Nous envoyer un message",
+    "location": "Ben Guerir, Maroc",
+    "form": {
+      "name_label": "Nom",
+      "email_label": "Email",
+      "message_label": "Message",
+      "name_placeholder": "Votre nom",
+      "email_placeholder": "vous@exemple.com",
+      "message_placeholder": "Parlez-nous de votre projet…",
+      "sending": "Envoi…",
+      "success": "Message envoyé. Nous vous répondrons bientôt.",
+      "error": "Une erreur est survenue. Veuillez réessayer.",
+      "error_name": "Veuillez entrer votre nom complet (au moins 2 caractères).",
+      "error_email": "Veuillez entrer une adresse e-mail valide.",
+      "error_message": "Votre message doit comporter au moins 10 caractères."
+    }
+  },
+  "footer": {
+    "tagline": "Construit à Ben Guerir, Maroc — 2025"
+  }
+}

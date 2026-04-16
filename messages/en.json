@@ -1,0 +1,94 @@
+{
+  "nav": {
+    "services": "Services",
+    "projects": "Projects",
+    "team": "Team",
+    "contact": "Contact",
+    "cta": "Contact us"
+  },
+  "hero": {
+    "label": "Ben Guerir, Morocco · Est. 2025",
+    "headline1": "Build the Next.",
+    "headline2": "With AI, Robotics & Web.",
+    "body": "We are a team of 4 engineers specializing in AI, Machine Learning, Robotics, and Full-Stack Development. We turn complex ideas into concrete, innovative solutions.",
+    "cta_primary": "See our work",
+    "cta_secondary": "Contact us",
+    "stats": {
+      "projects": "Projects",
+      "awards": "Awards",
+      "clients": "Clients",
+      "technologies": "Technologies"
+    }
+  },
+  "about": {
+    "label": "WHO WE ARE",
+    "title": "Engineering at the intersection of AI, Robotics, and Web.",
+    "body1": "Nexbuild is an engineering collective built by passionate engineers who work at the intersection of artificial intelligence, robotics, and web technologies.",
+    "body2": "We deliver production-grade solutions for startups, industrial groups, and research institutions — from computer vision systems and agentic AI pipelines to full-stack platforms and autonomous robots. Every project is approached with engineering rigor and a focus on real-world impact.",
+    "card1_title": "Production-grade",
+    "card1_body": "Every solution is built to be deployed, not just demoed.",
+    "card2_title": "Research-backed",
+    "card2_body": "We combine academic rigor with real-world engineering.",
+    "card3_title": "Multilingual",
+    "card3_body": "We build in French, English, and Arabic with full RTL support."
+  },
+  "services": {
+    "label": "WHAT WE DO",
+    "title": "Our services",
+    "ai_title": "AI & Machine Learning",
+    "ai_desc": "Large Language Models, RAG architectures, Computer Vision, NLP, Agentic AI pipelines, n8n workflow automation, MLOps, model fine-tuning, sentiment analysis, object detection.",
+    "robotics_title": "Robotics & Embedded Systems",
+    "robotics_desc": "ROS, Arduino, ESP32, FreeRTOS, inverse kinematics, gait programming, SolidWorks CAD, PID control, autonomous navigation, sensor fusion.",
+    "web_title": "Web & Mobile Development",
+    "web_desc": "React, Next.js, TypeScript, FastAPI, Flask, Node.js, Expo / React Native, full-stack platforms, REST APIs, bilingual RTL web applications.",
+    "data_title": "Data Science & Analytics",
+    "data_desc": "Predictive modeling, dashboards (Power BI, Plotly, Dash), anomaly detection, MLflow, FAISS, Qdrant, statistical analysis, data pipelines."
+  },
+  "projects": {
+    "label": "WHAT WE BUILT",
+    "title": "Our work",
+    "filter_all": "All",
+    "filter_ai": "AI / ML",
+    "filter_robotics": "Robotics",
+    "filter_web": "Web",
+    "filter_data": "Data",
+    "github_button": "View on GitHub",
+    "huggingface_button": "View on HuggingFace"
+  },
+  "team": {
+    "label": "OUR TEAM",
+    "title": "The people behind Nexbuild",
+    "photo_placeholder": "[PHOTO: {name}]"
+  },
+  "clients": {
+    "label": "THEY TRUST US",
+    "title": "Our clients & partners"
+  },
+  "awards": {
+    "label": "RECOGNITION",
+    "title": "Awards & achievements"
+  },
+  "contact": {
+    "title": "Let's build together.",
+    "body": "Have a project in mind? We would love to hear about it.",
+    "button": "Send us a message",
+    "location": "Ben Guerir, Morocco",
+    "form": {
+      "name_label": "Name",
+      "email_label": "Email",
+      "message_label": "Message",
+      "name_placeholder": "Your name",
+      "email_placeholder": "you@example.com",
+      "message_placeholder": "Tell us what you're building…",
+      "sending": "Sending…",
+      "success": "Message sent. We'll reply soon.",
+      "error": "Something went wrong. Please try again.",
+      "error_name": "Please enter your full name (at least 2 characters).",
+      "error_email": "Please enter a valid email address.",
+      "error_message": "Your message must be at least 10 characters."
+    }
+  },
+  "footer": {
+    "tagline": "Built in Ben Guerir, Morocco — 2025"
+  }
+}
